@@ -1,0 +1,18 @@
+{
+  "name": "Muhamad Fahmi Ammar",
+  "shortName": "Fahmi",
+  "brand": "pamong.dev",
+  "role": "Full Stack Developer",
+  "specialty": "AI & Machine Learning",
+  "eyebrow": "PORTFOLIO / 2026",
+  "availability": "Open to opportunities",
+  "description": "I build modern digital experiences by combining full stack development, thoughtful engineering, and artificial intelligence.",
+  "primaryCta": {
+    "label": "Explore works",
+    "href": "#work"
+  },
+  "secondaryCta": {
+    "label": "Let's connect",
+    "href": "#contact"
+  }
+}

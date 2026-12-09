@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Home",
+    "href": "#home"
+  },
+  {
+    "label": "Work",
+    "href": "#work"
+  },
+  {
+    "label": "Tech Stack",
+    "href": "#stack"
+  },
+  {
+    "label": "Expertise",
+    "href": "#expertise"
+  },
+  {
+    "label": "About",
+    "href": "#highlights"
+  },
+  {
+    "label": "Credentials",
+    "href": "#credentials"
+  }
+]
