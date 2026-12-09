@@ -3,10 +3,17 @@
   "shortName": "Fahmi",
   "brand": "pamong.dev",
   "role": "Full Stack Developer",
-  "specialty": "AI & Machine Learning",
+  "specialty": "AI & Machine Learning Engineer",
+  "subtitle": "Building Digital Products & Intelligent Systems",
   "eyebrow": "PORTFOLIO / 2026",
   "availability": "Open to opportunities",
-  "description": "I build modern digital experiences by combining full stack development, thoughtful engineering, and artificial intelligence.",
+  "description": "Informatics Engineering graduate with experience in full stack development, machine learning research, and deep learning. I build modern digital products and explore intelligent solutions through data-driven engineering.",
+  "location": "Tangerang, Indonesia",
+  "email": "muh.fahmi.2001@gmail.com",
+  "socials": {
+    "github": "https://github.com/PamongDev/",
+    "linkedin": "https://www.linkedin.com/in/muhamad-fahmi-a-5b9827222/"
+  },
   "primaryCta": {
     "label": "Explore works",
     "href": "#work"
@@ -14,5 +21,7 @@
   "secondaryCta": {
     "label": "Let's connect",
     "href": "#contact"
-  }
+  },
+  "resume": "/documents/resume.pdf",
+  "profileImage": "/images/profile/profile.webp"
 }

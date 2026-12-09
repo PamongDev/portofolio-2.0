@@ -1,0 +1,237 @@
+[
+  {
+    "id": "chill",
+    "title": "Chill",
+    "category": "Full Stack Development",
+    "year": "2026",
+    "featured": true,
+    "role": "Full Stack Developer",
+    "description": "A full stack streaming platform designed to deliver a modern content browsing and viewing experience.",
+    "highlights": [
+      "Developed a React-based frontend application.",
+      "Built RESTful APIs using Express.js and Node.js.",
+      "Designed and managed relational data using PostgreSQL and Sequelize.",
+      "Implemented authentication, playlists, watch history, and interactive comments."
+    ],
+    "technologies": [
+      "react",
+      "express",
+      "nodejs",
+      "postgresql",
+      "sequelize"
+    ],
+    "thumbnail": "/images/projects/chill/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "live": "https://web-chill-react.vercel.app",
+      "github": "https://github.com/PamongDev"
+    }
+  },
+  {
+    "id": "ecommerce-analytics-helm-bogo",
+    "title": "End-to-End E-Commerce Analytics – Helm Bogo",
+    "category": "Data Analysis & BI",
+    "year": "2026",
+    "featured": true,
+    "role": "Data Analyst",
+    "description": "Architected a relational database and developed interactive BI dashboards to analyze profitability, return costs, and procurement efficiency.",
+    "highlights": [
+      "Designed a 15-table relational database simulating complete e-commerce operations.",
+      "Engineered data models joining sales, returns, and purchase fact tables.",
+      "Developed Tableau dashboards to track gross profit, net profit, and margins.",
+      "Analyzed return rates, sunk cost losses, and restockable inventory.",
+      "Visualized procurement trends and supplier efficiency."
+    ],
+    "technologies": [
+      "tableau",
+      "python",
+      "data-modeling",
+      "business-intelligence"
+    ],
+    "thumbnail": "/images/projects/helm-bogo/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/End-to-End-E-Commerce-Analytics-Helm-Bogo",
+      "live": "",
+      "documentation": "/documents/projects/helm-bogo.pdf"
+    }
+  },
+  {
+    "id": "agricultural-export-catalog",
+    "title": "B2B Export Web Catalog – PT Air Sungai Mahakam",
+    "category": "Web Development",
+    "year": "2026",
+    "featured": true,
+    "role": "Web Developer",
+    "description": "A Laravel-based B2B export catalog and company profile designed to showcase agricultural commodities for international trade.",
+    "highlights": [
+      "Developed a full stack web catalog using Laravel.",
+      "Designed database structures for agricultural product specifications.",
+      "Built a digital catalog for ginger, turmeric, and palm fruit.",
+      "Integrated a custom interface for an international business presence."
+    ],
+    "technologies": [
+      "laravel",
+      "php",
+      "mysql",
+      "database-design"
+    ],
+    "thumbnail": "/images/projects/air-sungai-mahakam/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "live": "https://airsungaimahakam.com/",
+      "github": "",
+      "documentation": "/documents/projects/laravel.pdf"
+    }
+  },
+  {
+    "id": "maize-seed-classification",
+    "title": "Maize Seed Quality Classification",
+    "category": "Computer Vision",
+    "year": "2024",
+    "featured": true,
+    "role": "Machine Learning Engineer",
+    "description": "A research project implementing DeepSMOTE and EfficientNet to classify maize seed quality under imbalanced dataset conditions.",
+    "highlights": [
+      "Applied DeepSMOTE to address dataset imbalance.",
+      "Compared EfficientNet B0, B1, and B2 architectures.",
+      "Implemented K-Fold Cross Validation.",
+      "Evaluated model performance with and without DeepSMOTE.",
+      "Implemented the research using PyTorch."
+    ],
+    "technologies": [
+      "python",
+      "pytorch",
+      "efficientnet",
+      "deepsmote",
+      "computer-vision"
+    ],
+    "thumbnail": "/images/projects/maize-seed/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/DeepSMOTE-EfficientNet",
+      "live": "",
+      "documentation": "/documents/projects/maize-seed.pdf"
+    }
+  },
+  {
+    "id": "tuberculosis-classification",
+    "title": "Tuberculosis Classification with Multi-Architecture CNN",
+    "category": "Computer Vision",
+    "year": "2024",
+    "featured": false,
+    "role": "Research Assistant",
+    "description": "A deep learning research project comparing CNN architectures for tuberculosis image classification.",
+    "highlights": [
+      "Compared EfficientNet, GoogleNet, MobileNetV2, and SeResNet.",
+      "Performed hyperparameter tuning for learning rate, batch size, and optimizer.",
+      "Evaluated model performance across training, validation, and testing datasets.",
+      "Implemented the research using PyTorch."
+    ],
+    "technologies": [
+      "python",
+      "pytorch",
+      "efficientnet",
+      "googlenet",
+      "mobilenet",
+      "seresnet",
+      "computer-vision"
+    ],
+    "thumbnail": "/images/projects/tuberculosis/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/TBC-Classification",
+      "live": "",
+      "documentation": "/documents/projects/tuberculosis.pdf"
+    }
+  },
+  {
+    "id": "air-pollutant-prediction",
+    "title": "Air Pollutant Sensor Time Series Forecasting",
+    "category": "Time Series",
+    "year": "2024",
+    "featured": false,
+    "role": "Machine Learning Engineer",
+    "description": "A multivariate time series forecasting project using LSTM and GRU with Grid Search hyperparameter optimization.",
+    "highlights": [
+      "Used a multivariate time series dataset from the UCI Machine Learning Repository.",
+      "Performed missing value handling, outlier detection, and normalization.",
+      "Applied correlation-based feature selection and time-series windowing.",
+      "Compared LSTM and GRU architectures.",
+      "Optimized learning rate and optimizer using Grid Search."
+    ],
+    "technologies": [
+      "python",
+      "tensorflow",
+      "lstm",
+      "gru",
+      "time-series",
+      "grid-search"
+    ],
+    "thumbnail": "/images/projects/air-pollutant/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/Prediksi-Sensor-Polutan-Udara-Time-Series-Menggunakan-LSTM-Grid-Search",
+      "live": "",
+      "documentation": "/documents/projects/air-pollutant.pdf"
+    }
+  },
+  {
+    "id": "sentiment-analysis-genshin",
+    "title": "Genshin Impact Review Sentiment Analysis",
+    "category": "Natural Language Processing",
+    "year": "2024",
+    "featured": false,
+    "role": "Machine Learning Engineer",
+    "description": "A sentiment classification project using BERT embeddings with SVM and Logistic Regression to analyze Google Play Store reviews.",
+    "highlights": [
+      "Collected user reviews through web scraping.",
+      "Performed text cleaning, normalization, and tokenization.",
+      "Extracted text embeddings using BERT.",
+      "Compared SVM and Logistic Regression classifiers."
+    ],
+    "technologies": [
+      "python",
+      "bert",
+      "svm",
+      "logistic-regression",
+      "nlp"
+    ],
+    "thumbnail": "/images/projects/genshin-impact/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/Analisis-Sentimen-Genshin-Impact-di-Play-Store",
+      "live": "",
+      "documentation": "/documents/projects/genshin-impact.pdf"
+    }
+  },
+  {
+    "id": "anime-recommendation",
+    "title": "Anime Recommendation System with Hybrid Collaborative Filtering",
+    "category": "Recommendation System",
+    "year": "2024",
+    "featured": false,
+    "role": "Machine Learning Engineer",
+    "description": "A hybrid collaborative filtering recommendation system that recommends anime based on user similarity and genre preferences.",
+    "highlights": [
+      "Performed data cleaning, deduplication, and feature selection.",
+      "Built an embedding-based recommendation model.",
+      "Identified similar users and extracted their preferred genres.",
+      "Generated recommendations based on similar user preferences.",
+      "Evaluated recommendation quality using NDCG, Diversity, and Precision."
+    ],
+    "technologies": [
+      "python",
+      "collaborative-filtering",
+      "recommendation-systems",
+      "ndcg"
+    ],
+    "thumbnail": "/images/projects/anime-recommendation/thumbnail.webp",
+    "gallery": [],
+    "links": {
+      "github": "https://github.com/PamongDev/Recommendation-Anime-Based-on-Genre-Preferences-dengan-pendekatan-Hybrid-Collaborative-Filtering",
+      "live": "",
+      "documentation": "/documents/projects/anime-recommendation.pdf"
+    }
+  }
+]

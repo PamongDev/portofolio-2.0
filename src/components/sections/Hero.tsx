@@ -1,9 +1,15 @@
 import profile from "@/data/profile.json";
+import HeroBackground from "@/components/ui/HeroBackground";
+import HeroAnimations from "@/components/ui/HeroAnimations";
 
 export default function Hero() {
   return (
-    <section id="home" className="hero-section">
-      <div className="container hero-grid">
+  <section id="home" className="hero-section">
+
+    <HeroBackground />
+    <HeroAnimations />
+
+    <div className="container hero-grid">
 
         <div className="hero-content">
 

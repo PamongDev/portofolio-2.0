@@ -1,5 +1,13 @@
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/components/sections/Hero";
+import Work from "@/components/sections/Work";
+import TechStack from "@/components/sections/TechStack";
+import Expertise from "@/components/sections/Expertise";
+import Highlights from "@/components/sections/Highlights";
+import Credentials from "@/components/sections/Credentials";
+import Contact from "@/components/sections/Contact";
+import Footer from "@/components/layout/Footer";
+import Gallery from "@/components/sections/Gallery";
 
 export default function Home() {
   return (
@@ -8,36 +16,16 @@ export default function Home() {
 
       <main>
         <Hero />
-
-        <section id="work" className="placeholder-section">
-          <div className="container">
-            <p className="section-eyebrow">
-              02 / SELECTED WORKS
-            </p>
-
-            <h2>
-              Things I've built<span>.</span>
-            </h2>
-
-            <p>
-              A collection of projects and experiments.
-              Coming next.
-            </p>
-          </div>
-        </section>
-
-        <section id="contact" className="placeholder-section">
-          <div className="container">
-            <p className="section-eyebrow">
-              LET'S CONNECT
-            </p>
-
-            <h2>
-              Let's build something<span>.</span>
-            </h2>
-          </div>
-        </section>
+        <Work />
+        <TechStack />
+        <Expertise />
+        <Highlights />
+        <Credentials />
+        <Gallery />
+        <Contact />
       </main>
+
+      <Footer />
     </>
   );
 }

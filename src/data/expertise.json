@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fullstack",
+    "title": "Full Stack Development",
+    "subtitle": "Building complete digital experiences",
+    "description": "Developing modern web applications by combining responsive frontend interfaces, backend architecture, API integration, and relational database management.",
+    "technologies": [
+      "react",
+      "nextjs",
+      "typescript",
+      "nodejs",
+      "express",
+      "postgresql",
+      "sequelize",
+      "laravel"
+    ]
+  },
+  {
+    "id": "ai-ml",
+    "title": "Artificial Intelligence & Machine Learning",
+    "subtitle": "Turning data into intelligent solutions",
+    "description": "Exploring machine learning and deep learning approaches across computer vision, natural language processing, time series forecasting, and recommendation systems.",
+    "technologies": [
+      "python",
+      "pytorch",
+      "tensorflow",
+      "efficientnet",
+      "bert",
+      "lstm",
+      "gru",
+      "scikit-learn"
+    ]
+  }
+]

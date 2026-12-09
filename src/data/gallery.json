@@ -1,0 +1,27 @@
+
+[
+  {
+    "id": "research-journey",
+    "title": "Research Journey",
+    "category": "Research",
+    "year": "2024",
+    "image": "/images/gallery/research.webp",
+    "description": "Machine learning and deep learning research activities."
+  },
+  {
+    "id": "development-process",
+    "title": "Development Process",
+    "category": "Development",
+    "year": "2026",
+    "image": "/images/gallery/development.webp",
+    "description": "Behind the scenes of building digital products."
+  },
+  {
+    "id": "academic-moments",
+    "title": "Academic Moments",
+    "category": "Academic",
+    "year": "2024",
+    "image": "/images/gallery/academic.webp",
+    "description": "Memorable moments from my academic journey."
+  }
+]

@@ -1,0 +1,303 @@
+
+[
+  {
+    "id": "html",
+    "name": "HTML5",
+    "category": "frontend",
+    "icon": "html5"
+  },
+  {
+    "id": "css",
+    "name": "CSS3",
+    "category": "frontend",
+    "icon": "css3"
+  },
+  {
+    "id": "javascript",
+    "name": "JavaScript",
+    "category": "frontend",
+    "icon": "javascript"
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "category": "frontend",
+    "icon": "typescript"
+  },
+  {
+    "id": "react",
+    "name": "React",
+    "category": "frontend",
+    "icon": "react"
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "category": "frontend",
+    "icon": "nextjs"
+  },
+  {
+    "id": "tailwind",
+    "name": "Tailwind CSS",
+    "category": "frontend",
+    "icon": "tailwindcss"
+  },
+  {
+    "id": "motion",
+    "name": "Motion",
+    "category": "frontend",
+    "icon": "motion"
+  },
+  {
+    "id": "gsap",
+    "name": "GSAP",
+    "category": "frontend",
+    "icon": "gsap"
+  },
+  {
+    "id": "nodejs",
+    "name": "Node.js",
+    "category": "backend",
+    "icon": "nodedotjs"
+  },
+  {
+    "id": "express",
+    "name": "Express.js",
+    "category": "backend",
+    "icon": "express"
+  },
+  {
+    "id": "laravel",
+    "name": "Laravel",
+    "category": "backend",
+    "icon": "laravel"
+  },
+  {
+    "id": "php",
+    "name": "PHP",
+    "category": "backend",
+    "icon": "php"
+  },
+  {
+    "id": "sequelize",
+    "name": "Sequelize",
+    "category": "backend",
+    "icon": "sequelize"
+  },
+  {
+    "id": "postgresql",
+    "name": "PostgreSQL",
+    "category": "database",
+    "icon": "postgresql"
+  },
+  {
+    "id": "mysql",
+    "name": "MySQL",
+    "category": "database",
+    "icon": "mysql"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "category": "ai-ml",
+    "icon": "python"
+  },
+  {
+    "id": "pytorch",
+    "name": "PyTorch",
+    "category": "ai-ml",
+    "icon": "pytorch"
+  },
+  {
+    "id": "tensorflow",
+    "name": "TensorFlow",
+    "category": "ai-ml",
+    "icon": "tensorflow"
+  },
+  {
+    "id": "keras",
+    "name": "Keras",
+    "category": "ai-ml",
+    "icon": "keras"
+  },
+  {
+    "id": "scikit-learn",
+    "name": "Scikit-learn",
+    "category": "ai-ml",
+    "icon": "scikitlearn"
+  },
+  {
+    "id": "efficientnet",
+    "name": "EfficientNet",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "mobilenet",
+    "name": "MobileNet",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "googlenet",
+    "name": "GoogleNet",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "seresnet",
+    "name": "SeResNet",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "cnn",
+    "name": "Convolutional Neural Network",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "deepsmote",
+    "name": "DeepSMOTE",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "lstm",
+    "name": "LSTM",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "gru",
+    "name": "GRU",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "bert",
+    "name": "BERT",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "svm",
+    "name": "Support Vector Machine",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "logistic-regression",
+    "name": "Logistic Regression",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "collaborative-filtering",
+    "name": "Collaborative Filtering",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "recommendation-systems",
+    "name": "Recommendation Systems",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "ndcg",
+    "name": "NDCG",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "time-series",
+    "name": "Time Series Forecasting",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "nlp",
+    "name": "Natural Language Processing",
+    "category": "ai-ml",
+    "icon": "brain"
+  },
+  {
+    "id": "pandas",
+    "name": "Pandas",
+    "category": "data",
+    "icon": "pandas"
+  },
+  {
+    "id": "numpy",
+    "name": "NumPy",
+    "category": "data",
+    "icon": "numpy"
+  },
+  {
+    "id": "matplotlib",
+    "name": "Matplotlib",
+    "category": "data",
+    "icon": "matplotlib"
+  },
+  {
+    "id": "seaborn",
+    "name": "Seaborn",
+    "category": "data",
+    "icon": "seaborn"
+  },
+  {
+    "id": "tableau",
+    "name": "Tableau",
+    "category": "data",
+    "icon": "tableau"
+  },
+  {
+    "id": "data-modeling",
+    "name": "Data Modeling",
+    "category": "data",
+    "icon": "database"
+  },
+  {
+    "id": "business-intelligence",
+    "name": "Business Intelligence",
+    "category": "data",
+    "icon": "chart"
+  },
+  {
+    "id": "feature-engineering",
+    "name": "Feature Engineering",
+    "category": "data",
+    "icon": "database"
+  },
+  {
+    "id": "web-scraping",
+    "name": "Web Scraping",
+    "category": "tools",
+    "icon": "code"
+  },
+  {
+    "id": "grid-search",
+    "name": "Grid Search",
+    "category": "tools",
+    "icon": "settings"
+  },
+  {
+    "id": "jupyter",
+    "name": "Jupyter Notebook",
+    "category": "tools",
+    "icon": "jupyter"
+  },
+  {
+    "id": "git",
+    "name": "Git",
+    "category": "tools",
+    "icon": "git"
+  },
+  {
+    "id": "microsoft-office",
+    "name": "Microsoft Office",
+    "category": "tools",
+    "icon": "microsoft"
+  }
+]

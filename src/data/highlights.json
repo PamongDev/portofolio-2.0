@@ -1,0 +1,69 @@
+{
+  "experiences": [
+    {
+      "id": "research-assistant",
+      "title": "Research Assistant – Machine Learning",
+      "organization": "Universitas Trunojoyo Madura",
+      "period": "2023 – Present",
+      "type": "professional",
+      "description": "Conducting machine learning and deep learning research across medical and agricultural datasets. Contributing to model development, CNN architecture evaluation, and training pipeline optimization.",
+      "tags": [
+        "Deep Learning",
+        "CNN",
+        "PyTorch",
+        "Research"
+      ]
+    },
+    {
+      "id": "admin-intern",
+      "title": "Administrative Intern",
+      "organization": "LPK Amanah Asa Optima",
+      "period": "May – October 2025",
+      "type": "professional",
+      "description": "Managed daily institutional administration, participant data entry, scheduling, document archiving, reporting, and communication with instructors and participants.",
+      "tags": [
+        "Administration",
+        "Coordination",
+        "Reporting"
+      ]
+    },
+    {
+      "id": "broadcasting-lead",
+      "title": "Head of Broadcasting & Media Division",
+      "organization": "UKM LDF FT – UTM",
+      "period": "2022 – 2023",
+      "type": "organization",
+      "description": "Led the media team, managed content strategy, and coordinated media programs to align with organizational objectives.",
+      "tags": [
+        "Leadership",
+        "Content Strategy",
+        "Media"
+      ]
+    },
+    {
+      "id": "pkm-ai",
+      "title": "PKM AI Program",
+      "organization": "Universitas Trunojoyo Madura",
+      "period": "2022 – 2023",
+      "type": "academic",
+      "description": "Contributed to the development of a thesis proposal submission website using the Waterfall methodology, Black Box testing, data collection, and manuscript preparation.",
+      "tags": [
+        "Web Development",
+        "Waterfall",
+        "Black Box Testing"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Informatics Engineering",
+      "institution": "Universitas Trunojoyo Madura",
+      "period": "Graduated January 2024",
+      "location": "Bangkalan, East Java, Indonesia",
+      "gpa": "3.61 / 4.00",
+      "credits": "150 Credits",
+      "thesis": "Maize Seed Quality Classification Using DeepSMOTE and EfficientNet",
+      "organization": "Head of Broadcasting & Media Division, UKM LDF FT"
+    }
+  ]
+}
